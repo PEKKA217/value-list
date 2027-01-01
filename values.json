@@ -310,5 +310,157 @@
  "Grey Diamond Logo": {
   "v": "0",
   "d": "0"
+ },
+ "Basic Red Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Basic Blue Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Basic Pink Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Basic Green Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Basic White Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Basic Black Hive Skin": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Wavy Yellow Hive Skin": {
+  "v": "0.5-0.75",
+  "d": "1"
+ },
+ "Wavy Cyan Hive Skin": {
+  "v": "1-2",
+  "d": "2"
+ },
+ "Wavy Festive Hive Skin": {
+  "v": "0.25-0.33",
+  "d": "2"
+ },
+ "Black Crowned Hive Skin": {
+  "v": "TBH",
+  "d": ""
+ },
+ "Hex Trim Hive Skin": {
+  "v": "17-20",
+  "d": ""
+ },
+ "Hastate Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Elliptic Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Cunate Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Cordate Leaf": {
+  "v": "0.2",
+  "d": ""
+ },
+ "Lanceolate Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Lyrate Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Oblique Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Rhomboid Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Reniform Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Spatulate Leaf": {
+  "v": "0.2",
+  "d": "3.5"
+ },
+ "Pizza Delivery Man": {
+  "v": "0",
+  "d": "0"
+ },
+ "Interrobang Block": {
+  "v": "0",
+  "d": "0"
+ },
+ "Theatrical Intruder": {
+  "v": "0",
+  "d": "0"
+ },
+ "Desperate Booth": {
+  "v": "0",
+  "d": "0"
+ },
+ "Built Ship": {
+  "v": "0",
+  "d": "0"
+ },
+ "Grey Shape Companion": {
+  "v": "0",
+  "d": "0"
+ },
+ "Waving Townsperson": {
+  "v": "0",
+  "d": "0"
+ },
+ "Cop And Robber": {
+  "v": "0",
+  "d": "0"
+ },
+ "Tough Potato": {
+  "v": "0",
+  "d": "0"
+ },
+ "Young Elf": {
+  "v": "0",
+  "d": "0"
+ },
+ "Shrugging Heart": {
+  "v": "0.5",
+  "d": "3.5"
+ },
+ "Classic Killroy": {
+  "v": "0",
+  "d": "0"
+ },
+ "Killroy With Hair": {
+  "v": "0",
+  "d": "0"
+ },
+ "Red Doodle Person": {
+  "v": "0",
+  "d": "0"
+ },
+ "Prism Painting": {
+  "v": "0.2",
+  "d": "1.5"
+ },
+ "Abstract Color Painting": {
+  "v": "",
+  "d": ""
+ },
+ "Banana Painting": {
+  "v": "0.2",
+  "d": "1.5"
  }
 }

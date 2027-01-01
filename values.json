@@ -1,6 +1,26 @@
 {
  "Star Cub Skin": {
-  "v": "",
-  "d": "8-9"
+  "v": "8-9",
+  "d": ""
+ },
+ "Robo Cub Skin": {
+  "v": "6-7",
+  "d": ""
+ },
+ "Brown Cub Skin": {
+  "v": "16-17",
+  "d": ""
+ },
+ "Bee Cub Skin": {
+  "v": "175-190",
+  "d": ""
+ },
+ "Peppermint Robo Cub Skin": {
+  "v": "90-95",
+  "d": ""
+ },
+ "Snow Cub Skin": {
+  "v": "100-105",
+  "d": ""
  }
 }

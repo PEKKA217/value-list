@@ -34,5 +34,53 @@
  "Ticket Voucher": {
   "v": "0.3-0.5",
   "d": ""
+ },
+ "Capricorn Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Aquarius Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Pisces Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Aries Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Taurus Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Gemini Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Cancer Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Leo Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Virgo Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Libra Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Scorpio Star Sign": {
+  "v": "1",
+  "d": "5"
+ },
+ "Sagittarius Star Sign": {
+  "v": "1",
+  "d": "5"
  }
 }

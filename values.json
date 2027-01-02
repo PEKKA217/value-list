@@ -698,5 +698,77 @@
  "Moai": {
   "v": "0.1",
   "d": "0"
+ },
+ "Orange Step Array": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Orange Green Tri Deco": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Orange Swirled Marble": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Blue And Green Marble": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Yellow Swirled Marble": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Diamond Cluster": {
+  "v": "0.15",
+  "d": "1"
+ },
+ "Diamond Trim": {
+  "v": "0.05",
+  "d": "0"
+ },
+ "Cyan Decorative Border": {
+  "v": "0.1",
+  "d": "0.5"
+ },
+ "Left Gold Swirl Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Right Gold Swirl Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Left Shining Diamond Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Right Shining Diamond Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Left Mythic Gem Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Right Mythic Gem Fleuron": {
+  "v": "1-1.5",
+  "d": "3"
+ },
+ "Purple Fleuron": {
+  "v": "0.25-0.33",
+  "d": "1.5"
+ },
+ "Royal Symbol": {
+  "v": "7-9",
+  "d": "3"
+ },
+ "Royal Bear": {
+  "v": "0.25-0.33",
+  "d": "1.5"
+ },
+ "Mythic M": {
+  "v": "0.25-0.33",
+  "d": "2"
  }
 }

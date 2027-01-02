@@ -16,11 +16,11 @@
   "d": ""
  },
  "Peppermint Robo Cub Skin": {
-  "v": "90-95",
+  "v": "85-90",
   "d": ""
  },
  "Snow Cub Skin": {
-  "v": "100-105",
+  "v": "95-100",
   "d": ""
  },
  "Bear Bee Voucher": {
@@ -462,5 +462,13 @@
  "Banana Painting": {
   "v": "0.2",
   "d": "1.5"
+ },
+ "Doodle Cub Skin": {
+  "v": "16-17",
+  "d": ""
+ },
+ "Stick Cub Skin": {
+  "v": "9-10",
+  "d": ""
  }
 }

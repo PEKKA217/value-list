@@ -554,5 +554,105 @@
  "Blowing Leaf": {
   "v": "0",
   "d": "0"
+ },
+ "Walking Stick Nymph": {
+  "v": "1",
+  "d": "3.5"
+ },
+ "Left Facing Ant": {
+  "v": "0.05",
+  "d": "0.5"
+ },
+ "Little Scorpion": {
+  "v": "0.05",
+  "d": "0.5"
+ },
+ "Menacing Mantis": {
+  "v": "0.05",
+  "d": "0.5"
+ },
+ "Precise Eye": {
+  "v": "0.2",
+  "d": "1.5"
+ },
+ "Fuzz Bomb": {
+  "v": "0.2",
+  "d": "1.5"
+ },
+ "Tabby Scratch": {
+  "v": "0.33",
+  "d": "1.5"
+ },
+ "Forward Facing Spider": {
+  "v": "0.2",
+  "d": "0.5"
+ },
+ "Forward Facing Aphid": {
+  "v": "0",
+  "d": "0"
+ },
+ "Right Facing Stump Snail": {
+  "v": "0.1",
+  "d": "0"
+ },
+ "Standing Bean Bug": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Small Blue Chick": {
+  "v": "0.1",
+  "d": "0"
+ },
+ "Tadpole": {
+  "v": "0.05",
+  "d": "1"
+ },
+ "Happy Fish": {
+  "v": "0",
+  "d": "0"
+ },
+ "Coiled Snake": {
+  "v": "0",
+  "d": "0"
+ },
+ "Standing Caterpillar": {
+  "v": "0",
+  "d": "0"
+ },
+ "Round Green Critter": {
+  "v": "0.1",
+  "d": "1"
+ },
+ "Flying Magenta Critter": {
+  "v": "0.1",
+  "d": "1"
+ },
+ "Blue Triangle Critter": {
+  "v": "0.1",
+  "d": "1"
+ },
+ "Purple Pointed Critter": {
+  "v": "0.1",
+  "d": "1"
+ },
+ "Orange Leg Critter": {
+  "v": "0.1",
+  "d": "1"
+ },
+ "Giraffe": {
+  "v": "0",
+  "d": "0"
+ },
+ "Orphan Dog": {
+  "v": "0",
+  "d": "0"
+ },
+ "Evil Pig": {
+  "v": "0",
+  "d": "0"
+ },
+ "Nessie": {
+  "v": "28-32",
+  "d": "4"
  }
 }

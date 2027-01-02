@@ -473,86 +473,86 @@
  },
  "Satisfying Nectar Icon": {
   "v": "0.15",
-  "d": ""
+  "d": "3"
  },
  "Refreshing Nectar Icon": {
   "v": "0.15",
-  "d": ""
+  "d": "3"
  },
  "Motivating Nectar Icon": {
   "v": "0.15",
-  "d": ""
+  "d": "3"
  },
  "Invigorating Nectar Icon": {
   "v": "0.15",
-  "d": ""
+  "d": "3"
  },
  "Comforting Nectar Icon": {
   "v": "0.15",
-  "d": ""
+  "d": "3"
  },
  "Small Tickseed": {
   "v": "0.05",
-  "d": ""
+  "d": "0.5"
  },
  "Small White Daisy": {
   "v": "0.05",
-  "d": ""
+  "d": "0.5"
  },
  "Small Pink Tulip": {
   "v": "0.05",
-  "d": ""
+  "d": "1"
  },
  "Small Dandelion": {
   "v": "0.05",
-  "d": ""
+  "d": "0.5"
  },
  "Purple 4-Point Flower": {
   "v": "0.25",
-  "d": ""
+  "d": "1.5"
  },
  "Spore Covered Puffshroom": {
   "v": "0",
-  "d": ""
+  "d": "0.5"
  },
  "White Button Mushroom": {
   "v": "0",
-  "d": ""
+  "d": "0.5"
  },
  "Fly Agaric Mushroom": {
   "v": "0.05",
-  "d": ""
+  "d": "1"
  },
  "Porcini Mushroom": {
   "v": "0",
-  "d": ""
+  "d": "0.5"
  },
  "Oiler Mushroom": {
   "v": "0.15",
-  "d": ""
+  "d": "1.5"
  },
  "Morel Mushroom": {
   "v": "0.15",
-  "d": ""
+  "d": "1.5"
  },
  "Chanterelle Mushroom": {
   "v": "0.15",
-  "d": ""
+  "d": "1.5"
  },
  "Shiitake Mushroom": {
   "v": "0.15",
-  "d": ""
+  "d": "1.5"
  },
  "Black Truffle Mushroom": {
   "v": "0.25",
-  "d": ""
+  "d": "1.5"
  },
  "Prismatic Mushroom": {
   "v": "1-2",
-  "d": ""
+  "d": "2"
  },
  "Blowing Leaf": {
   "v": "0",
-  "d": ""
+  "d": "0"
  }
 }

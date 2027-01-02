@@ -470,5 +470,89 @@
  "Stick Cub Skin": {
   "v": "9-10",
   "d": ""
+ },
+ "Satisfying Nectar Icon": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Refreshing Nectar Icon": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Motivating Nectar Icon": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Invigorating Nectar Icon": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Comforting Nectar Icon": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Small Tickseed": {
+  "v": "0.05",
+  "d": ""
+ },
+ "Small White Daisy": {
+  "v": "0.05",
+  "d": ""
+ },
+ "Small Pink Tulip": {
+  "v": "0.05",
+  "d": ""
+ },
+ "Small Dandelion": {
+  "v": "0.05",
+  "d": ""
+ },
+ "Purple 4-Point Flower": {
+  "v": "0.25",
+  "d": ""
+ },
+ "Spore Covered Puffshroom": {
+  "v": "0",
+  "d": ""
+ },
+ "White Button Mushroom": {
+  "v": "0",
+  "d": ""
+ },
+ "Fly Agaric Mushroom": {
+  "v": "0.05",
+  "d": ""
+ },
+ "Porcini Mushroom": {
+  "v": "0",
+  "d": ""
+ },
+ "Oiler Mushroom": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Morel Mushroom": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Chanterelle Mushroom": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Shiitake Mushroom": {
+  "v": "0.15",
+  "d": ""
+ },
+ "Black Truffle Mushroom": {
+  "v": "0.25",
+  "d": ""
+ },
+ "Prismatic Mushroom": {
+  "v": "1-2",
+  "d": ""
+ },
+ "Blowing Leaf": {
+  "v": "0",
+  "d": ""
  }
 }
